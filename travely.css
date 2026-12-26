@@ -1,0 +1,593 @@
+body{
+  margin: 0;
+  padding: 0;
+
+  font-family: 'Raleway', sans-serif;
+  scroll-behavior: smooth;
+}
+
+  .navbar {
+  position: fixed; /* or fixed */
+  top: 12px;
+  left: 100px;
+  width: 100%;
+
+  max-width: 1200px; /* Adjust as needed */
+  z-index: 10; /* Ensures navbar stays above the image */
+  background-color: transparent; /* Makes image visible underneath */
+}
+
+.travel-hero {
+  background-image: url("hero\ image.webp");
+  background-repeat: no-repeat;
+  background-attachment: relative;
+  background-size: cover;
+  background-position: center;
+  background-color:#3B4946;
+  background-blend-mode:overlay;
+  height: 140vh;
+}
+.image-block{
+  position: relative;
+
+}
+.experience-tag
+{
+  position:absolute;
+  top:420px;
+  left:30px;
+  background-color:white
+}
+
+/* differentiators card here */
+.diff-card {
+  transition: transform 0.3s ease; 
+  box-shadow: -1px 5px 27px 0px rgba(0, 0, 0, 0.20);
+  
+}
+.diff-card:hover {
+  transform: translateX(10px);
+}
+
+.spot-tags-1{
+  font-size: 0.9rem;
+  left: 390px;
+  
+}
+.spot-tags-4{
+  left: 560px;
+  font-size: 0.7rem;
+}
+.spot-tags{
+  left: 500px;
+  font-size: 0.7rem;
+}
+.tag-pill-1{
+  background-color: rgba(255, 255, 255, 0.089);
+  backdrop-filter: blur(5px);
+  padding: 5px 10px;
+  border-radius: 20px;
+  
+  right:12px;
+}
+.tag-pill-2{
+  top: 4%;
+  left:20px;
+  background-color: salmon;
+  color:white;
+  border-radius: 10px;
+  padding: 1px 5px;
+  
+  
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.tag-pill-3{
+  background-color: rgba(255, 255, 255, 0.628);
+  backdrop-filter: blur(8px);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  margin-top:5px ;
+  left: 260px;
+  color: black;
+  font-weight: bold;
+}
+.hidden-text{
+  display:none;
+}
+
+.spot-details:hover .hidden-text{
+  display: block;
+  animation: fadeIn 0.5s ease-in-out;
+
+  
+
+}
+.tour-label-1 {
+  top: 0;
+  left: 10px;
+  display:block;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  background-color: #5ABA81;
+
+}
+.tour-label-2{
+  top: 0;
+  left: 10px;
+  display:block;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  background-color:#E74C3C
+}
+.tour-label-3{
+  top: 0;
+  left: 10px;
+  display:block;
+  margin-top: 10px;
+  font-size: 0.7rem;
+  background-color:#8E44AD;
+  color: white;
+}
+.tour-card:hover{
+  box-shadow: #5ABA81 0px 5px 15px -5px;
+  border-radius: inherit;
+
+}
+.tour-img-wrap img {
+  object-fit: cover;
+}
+.tour-card:hover .tour-img-wrap img{
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+
+
+}
+.testimonials {
+  background: #e0f7f784; /* light blue-green */
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.testimonials h2 {
+  margin-bottom: 4px;
+  font-size: 1.8em;
+  color: #333;
+}
+.testimonials h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #5ABA81; /* accent color */
+  margin: 18px 8px 2px;
+}
+.testimonials h2::before {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #5ABA81; /* accent color */
+  margin: 16px 8px 2px;
+}
+
+.testimonial-container {
+
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* makes it responsive */
+}
+
+.testimonial-card {
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 350px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.profile-pic {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  top: -40px;
+  left: 140px;
+}
+.profile-pic-2 {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  top: -40px;
+  left: 140px;
+}
+.profile-pic-3 {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  top: -40px;
+  left: 140px;
+}
+
+.stars {
+  color: #f5a623; /* gold stars */
+  font-size: 1.2em;
+  margin: 10px 0;
+
+}
+
+.role {
+  font-size: 0.9em;
+  color: #777;
+}
+.btn-explore:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.btn-outline-cta {
+  border: 2px solid #5ABA81;
+  color: #5ABA81;
+  background-color: transparent;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+.btn-outline-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-color: #5ABA81;
+}
+.highlight-card{
+  display: flex;
+  box-shadow: -1px 5px 27px 0px rgba(0, 0, 0, 0.20);
+  border-top-right-radius: 14px;
+  border-bottom-right-radius: 14px;
+  border-left: 4px solid #5ABA81;
+  padding: 15px;
+
+
+}
+.highlight-card .card-icon {
+  background-color:#E5F6F0;
+  border-radius: 10px;
+  padding: 5px 10px; 
+  color: #5ABA81;
+  margin-right: 15px;
+}
+.highlight-card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+.highlight-card:hover {
+  transform: translateX(10px);
+  transition: transform 0.3s ease;
+}
+
+
+
+
+
+
+/* About Page styliing start here */
+.hero-content {
+  margin-top: 90px;
+
+  z-index: 1; /* Ensures content stays above the image */
+}
+.about-image{
+  background-image: url("hero\ image.webp");
+  background-repeat: no-repeat;
+  background-attachment: relative;
+
+  background-position: center;
+  height: 500px;
+  object-fit: cover;
+  filter: brightness(0.6);
+
+  
+  width: 100%;
+  z-index: 0; /* Ensures image stays behind the content */
+}
+
+.why-us-image{
+  border-radius: 10px;
+  box-shadow: -1px 5px 27px 0px rgba(0, 0, 0, 0.20);
+  object-fit: cover;
+}
+.subtitle::before {
+  content: "";
+  display: inline-block;
+  width: 35px;
+  height: 2px;
+  margin-bottom: 5px;
+  background-color: #5ABA81; /* accent color */
+  margin-right: 10px;
+}
+.subtitle{
+  color: #5ABA81;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+
+.capability-card {
+  border-radius: 10px;
+  border-left: 4px solid #5aba8060;
+  padding: 25px;
+  height: 100%;
+  box-shadow: -1px 5px 27px 0px rgba(0, 0, 0, 0.20);
+
+}
+.capability-card:hover  {
+    transform: translateY(-10px);
+    transition: transform 0.3s ease;
+    border-left-color: #5ABA81;
+}
+.cap-icon  {
+  font-size: 1.5rem;
+  padding: 5px 10px; 
+  color: #5ABA81;
+
+}
+.capability-card h5 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+.capability-card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.region-filters li {
+  cursor: pointer;
+  color: #6c757d;
+  font-weight: 500;
+}
+.region-filters li.filter-active {
+  color: #28a745; /* match your green */
+  border-bottom: 2px solid #28a745;
+   /* underline effect */
+}
+/* ===== Filter Bar Underline Effect ===== */
+.region-filters {
+  position: relative;
+}
+
+.region-filters li {
+  cursor: pointer;
+  color: #6c757d;
+  font-weight: 500;
+  padding-bottom: 8px;
+  position: relative;
+  transition: color 0.3s ease;
+  list-style: none;
+}
+
+.region-filters li::after {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #28a745;
+  transition: width 0.3s ease;
+}
+
+.region-filters li.filter-active {
+  color: #28a745;
+}
+
+.region-filters li.filter-active::after {
+  width: 100%;
+}
+
+.region-filters li:hover {
+  color: #28a745;
+}
+
+.region-filters li:hover::after {
+  width: 100%;
+}
+
+/* ===== Place Card Styling ===== */
+.place-card {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 450px;
+  padding: 0;
+  
+  
+}
+
+.place-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.13);
+}
+
+.place-card .card-image {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  
+  overflow: hidden;
+}
+
+.place-card .card-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+  margin:0%;
+  padding:0%;
+}
+
+.place-card:hover .card-image img {
+  transform: scale(1.05);
+}
+
+.place-card .card-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #fff;
+}
+
+.card-badge.highlight   { background-color:#E67E22;  }
+.card-badge.trending    { background-color:#5ABA81;  }
+.card-badge.wilderness  { background-color:#E74C3C; }
+.card-badge.explorer    { background-color: #2980B9; }
+.card-badge.premier     { background-color:  #E74C3C;}
+.card-badge.heritage    { background-color: #16A085; }
+.card-badge.exotic      { background-color: #D35400; }
+.card-badge.coastal     { background-color: #1ABC9C; }
+.card-badge.spiritual   { background-color: #7D3C98; }
+
+.place-card .card-body {
+  padding: 18px 20px 20px;
+}
+
+.place-card .location-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.place-card .location-label i {
+  color: #5ABA81;
+  font-size: 1rem;
+}
+
+.place-card .card-body p {
+  font-size: 0.8rem;
+  font-weight: lighter;
+  color: #6c757d;
+  border-bottom: 1px solid #e9ecef;
+  padding-bottom: 12px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.place-card .card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.place-card .tours-badge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.85rem;
+  color: #555;
+  font-weight: lighter;
+}
+
+.place-card .tours-badge i {
+  color: #5ABA81;
+  font-size: 1rem;
+}
+
+.place-card .starting-price {
+  font-size: 1.1rem;
+  color:#5ABA81 ;
+}
+
+.place-card .card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #5ABA81;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: gap 0.2s ease;
+}
+
+.place-card .card-link:hover {
+  gap: 9px;
+  color: #1a4fba;
+}
+.place-item {
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.cta-banner {
+  background-color: #5ABA81;
+  border-radius: 16px;
+  padding: 35px 40px;
+  color: white;
+}
+
+.cta-banner h4 {
+  color: white;
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.cta-banner p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.cta-banner .cta-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cta-banner .cta-content i {
+  font-size: 2.5rem;
+  color: white;
+}
+.tag-filter{
+  padding: 10px 17px;
+  border: 1px solid grey;
+  border-radius:8px ;
+  background-color:white;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: grey;
+  
+
+}
+.tag-filter:hover{
+  border-color: #16A085;
+  color: #5ABA81;
+}
+
+.spotlight-overlay{
+  top: 100px;
+  left: 55px;
+  
+ 
+}
+
+.spot-destination-image{
+  background-color: black ;
+  filter: brightness(60%);
+  object-fit: cover;
+  
+
+}
